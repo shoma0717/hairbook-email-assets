@@ -1,0 +1,19 @@
+# hairbook-email-assets
+
+Static asset hosting for Hairbook Magazine email campaigns.
+
+Served via GitHub Pages at:
+`https://shoma0717.github.io/hairbook-email-assets/`
+
+## Files
+
+- `magnolia_hero.gif` — メイン記事ヒーロー（マグノリア取材）
+- `embellir_sq.gif` — サブ記事（EMBELLIR fleur）
+- `aura_sq.gif` — サブ記事（Aura）
+
+## Usage
+
+```html
+<img src="https://shoma0717.github.io/hairbook-email-assets/magnolia_hero.gif"
+     width="520" alt="..." style="display:block;width:100%;height:auto;">
+```
