@@ -10,6 +10,7 @@ Served via GitHub Pages at:
 - `magnolia_hero.gif` — メイン記事ヒーロー（マグノリア取材）
 - `embellir_sq.gif` — サブ記事（EMBELLIR fleur）
 - `aura_sq.gif` — サブ記事（Aura）
+- `hero_2612_cashback_v2.gif` — 2026年12月キャッシュバックキャンペーン メルマガのヒーロー（掲載中4店の紹介動画・600x400）
 
 ## Usage
 
